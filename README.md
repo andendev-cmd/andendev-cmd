@@ -4,7 +4,7 @@ I am a programmer who likes code that's well-organized, modular and made with lo
 
 # 📊 Stats
 
-![Snake animation](https://github.com/Adrian351lang/Adrian351lang/blob/main/dist/github-contribution-grid-snake-dark.svg)
+![Snake animation](dist/github-contribution-grid-snake-dark.svg)
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Adrian351lang&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)
 
