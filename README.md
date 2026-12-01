@@ -2,6 +2,11 @@
 
 I am a programmer who likes code that's well-organized, modular and made with love.
 
+
+<div class="links">
+  <img alt="Static Badge" src="https://img.shields.io/badge/codeberg-andendev-2288FF?style=flat&logo=Codeberg&labelColor=333333&link=https%3A%2F%2Fcodeberg.org%2Fandendev">
+</div>
+
 # 📊 Stats
 
 ![Snake animation](dist/github-contribution-grid-snake-dark.svg)
